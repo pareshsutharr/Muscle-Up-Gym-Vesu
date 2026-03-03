@@ -10,7 +10,7 @@ import {
 } from 'react-icons/fi';
 
 export const site = {
-  name: '[GYM NAME]',
+  name: 'Muscle Up Gym Vesu',
   location: '[ADDRESS]',
   phone: '[PHONE]',
   whatsapp: '[WA_NUMBER_E164]',
